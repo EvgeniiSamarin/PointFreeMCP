@@ -9,7 +9,7 @@ let package = Package(
     .library(name: "PointFreeKit", targets: ["PointFreeKit"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/modelcontextprotocol/swift-sdk.git", from: "0.12.1"),
+    .package(url: "https://github.com/modelcontextprotocol/swift-sdk.git", from: "1.0.0"),
     .package(url: "https://github.com/scinfu/SwiftSoup.git", from: "2.13.9"),
     .package(url: "https://github.com/apple/swift-argument-parser.git", from: "1.8.2"),
     .package(url: "https://github.com/pointfreeco/swift-dependencies.git", from: "1.17.1"),
